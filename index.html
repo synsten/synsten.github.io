@@ -5,46 +5,89 @@
   <title>sten site</title>
   <link rel="stylesheet" href="./style.css">
   <style>
+	@font-face {
+      font-family: 'WDXLLubrifontJPN';
+      src: url('./websvr_filez/fonts/WDXLLubrifontJPN-Regular.woff2') format('woff2');
+      font-weight: normal;
+      font-style: normal;
+    }
+	
+	@font-face {
+      font-family: 'zanjir';
+      src: url('./websvr_filez/fonts/zanjir-Regular.woff2') format('woff2');
+      font-weight: normal;
+      font-style: normal;
+    }
+	
+    .left-container {
+      display: flex;
+      justify-content: flex-start;
+      width: 100%;
+      padding-left: 20px;
+    }
+
     .vertical-text {
       writing-mode: vertical-rl;
       text-orientation: upright;
       font-family: "Yu Mincho", "MS Mincho", serif;
       font-size: 24px;
-      height: 300px;
+      height: 400px;
+      text-align: left;
     }
+	
+	.right-container {
+      writing-mode: vertical-rl;
+	  font-family: 'WDXLLubrifontJPN', 'zanjir', serif;
+      font-size: 34px;
+	  width: 100%;
+	  height: 750px;
+      padding-left: 40px;
+	  padding-top: 20px;
+	  text-align: left;
+	  font-weight: lighter;
+    }
+	
+	.bold-text {
+      font-weight: 599
+	}
+	
+	mark {
+      background-color: #fff44f; /* Soft yellow */
+	  color: #000000;
+	  padding: 4px 4px;
+	  border-radius: 3px;
+	}
   </style>
 </head>
 
-<body>
-  <!-- partial:index.partial.html -->
-
-  <head>
-  </head>
-
-  <body class="center bg2 max">
-    <div id="main">
-      <img class="intro" id="hi" src="./websvr_filez/images/malecondemiraflores.gif">
-      <div id="home">
-        <h4><a href="#home">Home</a>
-        </h4>
-      </div>
-      <img class="intro" id="about" src="./websvr_filez/images/stensite.gif">
-      <h2>ill post more shit l8r</h2>
-      <div class="vertical-text">
+<body class="center bg2 max">
+  <div id="main">
+    <img class="intro" id="hi" src="./websvr_filez/images/malecondemiraflores.gif">
+    <div id="home">
+      <h4><a href="#home">Home</a></h4>
+    </div>
+    <img class="intro" id="about" src="./websvr_filez/images/stensite.gif">
+    <h2>ill post more shit l8r</h2>
+    
+    <div class="left-container">
+      <div class="vertical-text" lang=jp>
         <p>国際化活動W3C</p>
         <p><img src="./websvr_filez/images/world2.png" alt="graphic of the world"> </p>
-        <p>ワールド・ワイド・</p>
-        <p>ウェッブを世界中に広げましょう！</p>
+        <p>ワールド・ワイド・ウェッブを世界中に広げましょう！</p>
       </div>
     </div>
-    <footer id="footer">
-      <img src="./websvr_filez/images/b.gif" alt="footer">
-      <p>where i got the code <a href="https://codepen.io/nikillpop/pen/VdJjJW">from</a></p>
-      <span><img src="./websvr_filez/images/ms_explr.gif"></span>
-    </footer>
-  </body>
-  <!-- partial -->
+	<div class="right-container">
+		<p>二番国際化活動W3C</p>
+        <p><mark>エジプト内務省</mark></p>
+		<p><mark>ご尽力いただいた全ての皆様に深く感謝いたします。中でも、<span class="bold-text">نور</span>博士、<span class="bold-text">محمد رمضان</span>様、<span class="bold-text">وزارة الداخلية المصرية</span>の多大なるご貢献に敬意を表します。</mark></p>
+		<p><mark>皆様のお力添えは決して忘れられることはありません。</mark></p>
+	</div>
+  </div>
 
+  <footer id="footer">
+    <img src="./websvr_filez/images/b.gif" alt="footer">
+    <p>where i got the code <a href="https://codepen.io/nikillpop/pen/VdJjJW">from</a></p>
+    <span><img src="./websvr_filez/images/ms_explr.gif"></span>
+  </footer>
 </body>
-
 </html>
